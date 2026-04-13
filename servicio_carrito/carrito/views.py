@@ -8,7 +8,7 @@ from drf_yasg import openapi
 from .models import ItemCarrito
 from .serializers import ItemCarritoSerializer, AgregarAlCarritoSerializer
 
-import carrito.constantes as cts
+import microservice.servicio_carrito.carrito.constantes as cts
 
 
 class AgregarAlCarritoView(APIView):
